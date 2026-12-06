@@ -1,0 +1,6 @@
+id=cpnv_volt_kprobe
+name=cpnv voltage kprobe
+version=1.0
+versionCode=1
+author=dsh
+description=Hook cpnv_get_min_volt_offset at post-fs-data
